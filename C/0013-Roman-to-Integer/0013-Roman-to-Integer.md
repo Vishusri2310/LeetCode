@@ -58,16 +58,3 @@ Explanation: M = 1000, CM = 900, XC = 90 and IV = 4.
 * It is guaranteed that `s` is a valid roman numeral in the range `[1, 3999]`.
 
 ---
-
-## Approach
-
-* Create a helper function `num()` that maps each individual Roman character (`I`, `V`, `X`, `L`, `C`, `D`, `M`) to its integer value.
-* Iterate through the string `s` from left to right.
-* Check if the current character and the next character form one of the six subtractive pairs (`IV`, `IX`, `XL`, `XC`, `CD`, `CM`).
-  * If matched, add the combined value (`4`, `9`, `40`, `90`, `400`, or `900`) to `ans` and increment `i` to skip the second character.
-  * Otherwise, add `num(s[i])` to `ans`.
-
-## Complexity Analysis
-
-* **Time Complexity:** `O(n)` — We traverse the string of length `n` once (and `n <= 15`, so it runs in constant bounded time). *(Note: Calling `strlen(s)` inside the loop condition evaluates in `O(n)` per check unless cached, though for `n <= 15` the overhead is negligible).*
-* **Space Complexity:** `O(1)` — Only a constant amount of extra memory is used for `ans` and the loop counter `i`.

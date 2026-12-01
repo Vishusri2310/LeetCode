@@ -43,14 +43,3 @@ The sum of nums[0] and nums[1] is 3 + 3 = 6, which equals the target. Therefore,
 * **Only one valid answer exists.**
 
 ---
-
-## Approach
-
-* Use two nested loops to check every pair of elements in the array.
-* For each element at index `i`, iterate through the remaining elements starting at `j = i + 1`.
-* If `nums[i] + nums[j] == target`, return `[i, j]`.
-
-## Complexity Analysis
-
-* **Time Complexity:** `O(n²)` — For each of the `n` elements, we check up to `n - 1` remaining elements.
-* **Space Complexity:** `O(1)` — Only a constant amount of extra space is used.
