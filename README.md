@@ -1,0 +1,21 @@
+# Leetcode
+
+A collection of my **LeetCode** solutions organized by programming language, including problem descriptions, approaches, and time/space complexity analysis.
+
+## Repository Structure
+
+```text
+Leetcode/
+├── README.md
+└── <Language>/
+    └── <0000-problem-name>/
+        ├── README.md
+        └── solution.<ext>
+```
+
+## File Details
+
+* **`<Language>/`** — Top-level folders grouping solutions by programming language.
+* **`<0000-problem-name>/`** — Individual problem folders using 4-digit zero-padded problem numbers for chronological sorting.
+* **`README.md`** — Problem statement, constraints, and link to the original LeetCode problem.
+* **`solution.<ext>`** — Accepted source code containing header comments with the approach, time complexity, and space complexity.
