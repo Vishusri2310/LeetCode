@@ -6,8 +6,8 @@
 
 // ## Complexity Analysis
 
-// * **Time Complexity:** `O(n²)` — For each of the `n` elements, we check up to `n - 1` remaining elements.
-// * **Space Complexity:** `O(1)` — Only a constant amount of extra space is used.
+// * Time Complexity: `O(n²)` — For each of the `n` elements, we check up to `n - 1` remaining elements.
+// * Space Complexity: `O(1)` — Only a constant amount of extra space is used.
 
 int* twoSum(int* nums, int numsSize, int target, int* returnSize) {
     for (int i =0;i<numsSize-1;i++){
