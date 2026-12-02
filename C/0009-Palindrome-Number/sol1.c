@@ -7,8 +7,8 @@
 
 // ## Complexity Analysis
 
-// * Time Complexity:** `O(log₁₀(x))` — The loop runs once for each digit in `x` (roughly \(\log_{10}(x) + 1\) iterations).
-// * Space Complexity:** `O(1)` — Only a constant amount of extra memory is used for `rev` and `i`.
+// * Time Complexity: `O(log₁₀(x))` — The loop runs once for each digit in `x` (roughly \(\log_{10}(x) + 1\) iterations).
+// * Space Complexity: `O(1)` — Only a constant amount of extra memory is used for `rev` and `i`.
 
 bool isPalindrome(long long int x) {
     if (x<0){
