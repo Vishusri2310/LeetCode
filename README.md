@@ -2,6 +2,10 @@
 
 A collection of my **LeetCode** solutions organized by programming language, including problem descriptions, approaches, and time/space complexity analysis.
 
+🔗 **LeetCode Profile:** [https://leetcode.com/u/vishusri2310/](https://leetcode.com/u/vishusri2310/)
+
+[![LeetCode Stats](https://jacoblin.cool)](https://leetcode.com/u/vishusri2310/)
+
 ## Repository Structure
 
 ```text
