@@ -4,7 +4,8 @@ A collection of my **LeetCode** solutions organized by programming language, inc
 
 🔗 **LeetCode Profile:** [Vishusri2310](https://leetcode.com/u/vishusri2310/)
 
-[![LeetCode Stats]](https://jacoblin.cool)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Vishusri2310?theme=dark&font=Fjord%20One&ext=heatmap)](https://leetcode.com/u/vishusri2310/)
+
 
 ## Repository Structure
 
