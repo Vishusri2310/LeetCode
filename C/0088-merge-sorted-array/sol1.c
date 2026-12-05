@@ -12,7 +12,7 @@
 
 void merge(int* nums1, int nums1Size, int m, int* nums2, int nums2Size, int n) {
     int index=0,temp;
-    if (n=0){
+    if (n==0){
         return;
     }
     for (int i=m;i<nums1Size;i++){
