@@ -20,3 +20,4 @@ int triangularSum(int* nums, int numsSize) {
     }
     return nums[0];
 }
+
