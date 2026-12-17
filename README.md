@@ -12,10 +12,10 @@ A collection of my **LeetCode** solutions organized by programming language, inc
 ```text
 Leetcode/
 ├── README.md
-└── <Language>/
-    └── <0000-problem-name>/
-        ├── README.md
-        └── solution.<ext>
+└── <0000-problem-name>/
+    ├── <0000-Problem-Name>.md
+    └── <language>/
+        └── sol1.<ext>
 ```
 
 ## File Details
